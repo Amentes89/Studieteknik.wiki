@@ -12,13 +12,20 @@ Meget af den læsning du får tildelt under dit studie er unødvendig.
 Ofte fortæller læreren de samme ting som studiematerialet gengiver.
 
 Primær læsning er: 
+
 Bøgerne som studiet tager udgangspunkt i.
+
 De ting du får udleveret fra dit studie.
 
+
 Sekundær læsning er: 
+
 Mindre fagbøger.
+
 Relevante artikler.
+
 Undersøgelser.
+
 
 Opnå kendskab til eksamenskriterierne
 Fokusér på hvad eksamen kræver, og hvor meget ekstra læsning/materiale der kan tilsidesættes..
@@ -39,22 +46,33 @@ Det vigtigste er ikke hvor ofte du læser, men snarere hvordan du læser.
 I stedet for at læse passivt, læs som om du havde en samtale med en intelligent ven. Når hun taler, lytter du opmærksomt. Når hun holder pause, bidrager du med egne ideer, og sammen skaber I ny information. Du føler dig energisk, ikke drænet når du forlader samtalen.
 
 Det eneste funktionelle akronym der findes i kontekst til studie er SCaR:
+
 Stop
+
 Complaining
+
 and
+
 Read
+
 
 Pseudo-skimming
 Jo længere en læseopgave er, desto mere sandsynligt er det at majoriteten af dens afsnit vil være udfyldning; altså information som du egentlig ikke behøver at læse.
 Udfyldning Afsnit kan f.eks. omfatte:
-•Baggrunds Historie
-•Sidehistorier
-•Undtagelser (Forskere ønsker ofte at være grundige)
-•Ekstra detaljer
+
+Baggrunds Historie
+
+Sidehistorier
+
+Undtagelser (Forskere ønsker ofte at være grundige)
+
+Ekstra detaljer
+
 Da denne type information meget sjældent bruges til eksamen, er det  en god idé at starte med hurtigt at skimme igennem hele materialet.
 Man kan så vurdere hvilke afsnit bør læses med omhu, og hvilke kan springes over.
  
 Læs kapitlet baglæns
+
 Fagbøger er sjældent spændingsromaner, og der er derfor intet at tabe ved at springe i teksten.
 Det kan være en god idé at begynde med at undersøge slutningen af et givent kapitel, da det ofte er hér at diverse notationer og lignende kan findes.
 Ved at møde nøgleord og temaer her først, styrker du din evne til at fokusere på dem når de dukker op i teksten bagefter.
