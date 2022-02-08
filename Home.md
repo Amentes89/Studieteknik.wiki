@@ -39,11 +39,10 @@ Det vigtigste er ikke hvor ofte du læser, men snarere hvordan du læser.
 I stedet for at læse passivt, læs som om du havde en samtale med en intelligent ven. Når hun taler, lytter du opmærksomt. Når hun holder pause, bidrager du med egne ideer, og sammen skaber I ny information. Du føler dig energisk, ikke drænet når du forlader samtalen.
 
 Det eneste funktionelle akronym der findes i kontekst til studie er SCaR:
-•Stop
-•Complaining
-
-•and
-•Read
+Stop
+Complaining
+and
+Read
 
 Pseudo-skimming
 Jo længere en læseopgave er, desto mere sandsynligt er det at majoriteten af dens afsnit vil være udfyldning; altså information som du egentlig ikke behøver at læse.
