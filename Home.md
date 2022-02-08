@@ -12,13 +12,13 @@ Meget af den læsning du får tildelt under dit studie er unødvendig.
 Ofte fortæller læreren de samme ting som studiematerialet gengiver.
 
 Primær læsning er:
-Bøgerne som studiet tager udgangspunkt i
-De ting du får udleveret fra dit studie
+Bøgerne som studiet tager udgangspunkt i.
+De ting du får udleveret fra dit studie.
 
 Sekundær læsning er:
-Mindre fagbøger
-Relevante artikler
-Undersøgelser
+Mindre fagbøger.
+Relevante artikler.
+Undersøgelser.
 
 Opnå kendskab til eksamenskriterierne
 Fokusér på hvad eksamen kræver, og hvor meget ekstra læsning/materiale der kan tilsidesættes..
