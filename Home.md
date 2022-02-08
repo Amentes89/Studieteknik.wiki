@@ -6,8 +6,11 @@
 
 Studieteknik
 10 Steps to Earning Awesome Grades (while studying less)
+
 Step 03
+
 Det er OK ikke at læse det hele
+
 Meget af den læsning du får tildelt under dit studie er unødvendig.
 Ofte fortæller læreren de samme ting som studiematerialet gengiver.
 
@@ -107,7 +110,9 @@ Der er et væld af faktorer der spiller ind i hvor godt hjernen bevarer informat
 Nu er mange eksperter uenige om nøjagtigheden og gyldigheden af ​​læringspyramiden, og jeg vil ikke vove at påstå, at de procenter, der er anført på den, er fuldstændig nøjagtige. Der er et væld af faktorer, der spiller ind i, hvor godt du kan bevare information, ikke mindst er den faktiske karakter af selve informationen - vores hjerner er mærkelige og bygget på millioner af års mærkelig, ikke-logisk evolution, så måden de husker fakta om matematik vil ikke være det samme de husker fakta om ninjaen, der kryber op bag dig. Alligevel fortæller både fornuft og min egen erfaring mig, at bunden af ​​pyramiden er mere eller mindre rigtig - at lære noget resulterer i højere fastholdelse i din egen hjerne. Dette skyldes, at du intenst behandler informationen med et mål om at kunne kommunikere dem i en form, der vil være forståelig for en person, der er mindre vidende end dig.
 
 Step 04.
+
 Planlæg hele din uddannelse
+
 Uden et godt planlægningssystem vil ting falde igennem. Dette kapitel handler om at hjælpe dig med at danne det planlægningssystem og opbygge de vaner, der holder det kørende.
 Find en dag at planlægge ugen på.
 Du bør finde en dag i ugen, som du bruger til at planlægge. Søndag er et godt valg, for det er lige før, du kommer tilbage i gang med ugen.
