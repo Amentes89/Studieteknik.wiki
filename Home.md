@@ -190,7 +190,11 @@ Næste gang du sætter et estimat i din tidsplan kan du så gange det med dit ra
 Brug Captain America-metoden til at nedbryde projekter
 
 Planlægning bør ikke stoppe på det ugentlige eller daglige niveau. Individuelle projekter bør opdeles i trin og prioriteres også - og dit mål her bør være at oprette en liste over trin, der kan handles på.
+
 For eksempel bør et overordnet trin som “Læs op til eksamen” skæres ud i flere mindre men klarere trin:
+
 Opsæt studieområde og download øvelse problemsæt fra Blackboard
+
 Gennemgå kapitlet om Cisco regel i lærebogen og tag en opsummering
+
 Gennemgå problemsæt
