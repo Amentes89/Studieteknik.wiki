@@ -2,10 +2,10 @@
 
 ### [Målpinde](https://github.com/Amentes89/Studieteknik/wiki/M%C3%A5lpinde)
 
-### Mark Down [Tutorial](https://www.Markdowntutorial.com)
+### [Mark Down](https://www.Markdowntutorial.com) Tutorial
 
 ### [Noter til 10 steps](https://github.com/Amentes89/Studieteknik/wiki/Noter-til-10-steps)
 
 ### [Overvejelser](https://github.com/Amentes89/Studieteknik/wiki/Overvejelser-vis_a_vis-vandfald-og-V-vs.-agile) vis-a-vis vandfald og V vs. agile
 
-### [Project To-do](https://github.com/Amentes89/Studieteknik/projects/1)
+### [Project](https://github.com/Amentes89/Studieteknik/projects/1) to-do list
