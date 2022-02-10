@@ -1,9 +1,9 @@
 ## Home
 https://github.com/Amentes89/Studieteknik/wiki
-## Mål pin 
-https://github.com/Amentes89/Studieteknik/wiki/M%C3%A5lpinde
 ## Mark Down Tutorial
 https://www.markdowntutorial.com/
+## Mål pin 
+https://github.com/Amentes89/Studieteknik/wiki/M%C3%A5lpinde
 ## Noter til 10 steps
 https://github.com/Amentes89/Studieteknik/wiki/Noter-til-10-steps
 ## Overvejelser vis-a-vis vandfald og V vs. agile
