@@ -1,4 +1,4 @@
-# Studieteknik wiki!
+## Studieteknik page-links.
 
 [Målpinde](https://github.com/Amentes89/Studieteknik/wiki/M%C3%A5lpinde)
 
