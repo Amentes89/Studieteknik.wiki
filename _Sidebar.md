@@ -1,6 +1,6 @@
 ## Home
 https://github.com/Amentes89/Studieteknik/wiki
-## Mark Down Tutorial
+## Markdown Tutorial
 https://www.markdowntutorial.com/
 ## Målpinde 
 https://github.com/Amentes89/Studieteknik/wiki/M%C3%A5lpinde
