@@ -2,7 +2,7 @@
 https://github.com/Amentes89/Studieteknik/wiki
 ## Mark Down Tutorial
 https://www.markdowntutorial.com/
-## Mål pin 
+## Målpinde 
 https://github.com/Amentes89/Studieteknik/wiki/M%C3%A5lpinde
 ## Noter til 10 steps
 https://github.com/Amentes89/Studieteknik/wiki/Noter-til-10-steps
