@@ -10,5 +10,5 @@ Overvejelser vis-a-vis [vandfald og V vs. agile](https://github.com/Amentes89/St
 
 [Project](https://github.com/Amentes89/Studieteknik/projects/1) to-do list
 
-[Use Case & Mockup](https://github.com/Amentes89/Studieteknik/wiki/Use-Case-&-Mockup)
+[Use Case & Wireframe](https://github.com/Amentes89/Studieteknik/wiki/Use-Case-&-Wireframe)
 
