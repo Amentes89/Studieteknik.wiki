@@ -25,12 +25,12 @@ Agile producerer vigtige målinger som leveringstid, cyklustid og gennemløb, de
 
 ## Vandfald
 Al softwareudvikling er forskellig og kræver en passende tilgang, der skal følges baseret på de interne og eksterne faktorer. Nogle situationer, hvor brugen af ​​vandfaldsmodellen er mest hensigtsmæssig, er når:
- *Kravene er meget veldokumenterede, klare og faste.
- *Produktdefinitionen er stabil.
- *Teknologi er forstået og er ikke dynamisk.
- *Der er ingen tvetydige krav.
- *Rigelige ressourcer med nødvendig ekspertise er tilgængelige for at understøtte produktet.
- *Projektet er kort.
+ * Kravene er meget veldokumenterede, klare og faste.
+ * Produktdefinitionen er stabil.
+ * Teknologi er forstået og er ikke dynamisk.
+ * Der er ingen tvetydige krav.
+ * Rigelige ressourcer med nødvendig ekspertise er tilgængelige for at understøtte produktet.
+ * Projektet er kort.
 
 Fordelene ved vandfaldsudvikling er, at det giver mulighed for afdelingsfordeling og kontrol. Der kan fastsættes en tidsplan med deadlines for hvert udviklingstrin, og et produkt kan fortsætte gennem udviklingsprocessens modelfaser én efter én.
 
