@@ -1,5 +1,6 @@
 ## Agile
-Agile er en iterativ og trinvis tilgang til projektledelse, der hjælper teams med at holde trit med kravene fra den moderne arbejdsplads. Den består af forskellige metoder, og alle er baseret på begreberne fleksibilitet, gennemsigtighed, kvalitet og løbende forbedringer.  
+Agile er en iterativ og trinvis tilgang til projektledelse, der hjælper teams med at holde trit med kravene fra den moderne arbejdsplads. Den består af forskellige metoder, og alle er baseret på begreberne fleksibilitet, gennemsigtighed, kvalitet og løbende forbedringer.
+
 Fordelene ved Agile gør ledernes arbejde lettere og giver dem mulighed for at have større kontrol over deres projekter. Det, der gør Agile projektledelse helt unik, er det faktum, at den både fokuserer at levere kvalitet og værdi til kunden og at gennemføre projektet inden for de givne projektbegrænsninger.
 
 I Agile projektledelse er test en integreret del af projektudførelsesfasen, hvilket betyder, at den samlede kvalitet af det endelige produkt er større. Kunden forbliver involveret i udviklingsprocessen og kan bede om ændringer afhængigt af markedsrealiteterne. Da Agile er en iterativ proces, bliver selvorganiserende teams ved med at lære og vokse med tiden og fortsætte med at forbedre sig.
@@ -22,20 +23,14 @@ De målinger, der bruges af agile teams til at estimere tid og omkostninger, må
 
 Agile producerer vigtige målinger som leveringstid, cyklustid og gennemløb, der hjælper med at måle teamets præstation, identificere flaskehalse og træffe datadrevne beslutninger for at rette op på dem.
 
-
-Hver software udviklet er forskellig og kræver en passende SDLC-tilgang, der skal følges baseret på de interne og eksterne faktorer. Nogle situationer, hvor brugen af ​​vandfaldsmodellen er mest hensigtsmæssig, er når:
-
-Kravene er meget veldokumenterede, klare og faste.
-
-Produktdefinitionen er stabil.
-
-Teknologi er forstået og er ikke dynamisk.
-
-Der er ingen tvetydige krav.
-
-Rigelige ressourcer med nødvendig ekspertise er tilgængelige for at understøtte produktet.
-
-Projektet er kort.
+## Vandfald
+Al softwareudvikling er forskellig og kræver en passende tilgang, der skal følges baseret på de interne og eksterne faktorer. Nogle situationer, hvor brugen af ​​vandfaldsmodellen er mest hensigtsmæssig, er når:
+ *Kravene er meget veldokumenterede, klare og faste.
+ *Produktdefinitionen er stabil.
+ *Teknologi er forstået og er ikke dynamisk.
+ *Der er ingen tvetydige krav.
+ *Rigelige ressourcer med nødvendig ekspertise er tilgængelige for at understøtte produktet.
+ *Projektet er kort.
 
 Fordelene ved vandfaldsudvikling er, at det giver mulighed for afdelingsfordeling og kontrol. Der kan fastsættes en tidsplan med deadlines for hvert udviklingstrin, og et produkt kan fortsætte gennem udviklingsprocessens modelfaser én efter én.
 
