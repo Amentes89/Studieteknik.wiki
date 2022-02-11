@@ -1,3 +1,18 @@
+## Vandfald
+Al softwareudvikling er forskellig og kræver en passende tilgang, der skal følges baseret på de interne og eksterne faktorer. Nogle situationer, hvor brugen af ​​vandfaldsmodellen er mest hensigtsmæssig, er når:
+ * Kravene er meget veldokumenterede, klare og faste.
+ * Produktdefinitionen er stabil.
+ * Teknologi er forstået og er ikke dynamisk.
+ * Der er ingen tvetydige krav.
+ * Rigelige ressourcer med nødvendig ekspertise er tilgængelige for at understøtte produktet.
+ * Projektet er kort.
+
+Fordelene ved vandfaldsudvikling er, at det giver mulighed for afdelingsfordeling og kontrol. Der kan fastsættes en tidsplan med deadlines for hvert udviklingstrin, og et produkt kan fortsætte gennem udviklingsprocessens modelfaser én efter én.
+
+Udviklingen går fra koncept, over design, implementering, test, installation, fejlfinding og ender ved drift og vedligeholdelse. Hver udviklingsfase forløber i streng rækkefølge.
+
+Ulempen ved vandfaldsudvikling er, at den ikke tillader megen refleksion eller revision. Når først en applikation er i teststadiet, er det meget svært at gå tilbage og ændre noget, der ikke var veldokumenteret eller gennemtænkt i konceptfasen.
+
 ## Agile
 Agile er en iterativ og trinvis tilgang til projektledelse, der hjælper teams med at holde trit med kravene fra den moderne arbejdsplads. Den består af forskellige metoder, og alle er baseret på begreberne fleksibilitet, gennemsigtighed, kvalitet og løbende forbedringer.
 
@@ -22,18 +37,3 @@ Holdenes tværfunktionelle karakter hjælper også medlemmerne med at lære nye 
 De målinger, der bruges af agile teams til at estimere tid og omkostninger, måling af projektydelse er mere nøjagtige og relevante end dem, der bruges i traditionelle metoder. Agile lægger vægt på at producere resultater og optimere ydeevnen, mens metrikkerne i Waterfall-metodologien viser, hvor tæt projektet følger de anslåede omkostninger og tid.
 
 Agile producerer vigtige målinger som leveringstid, cyklustid og gennemløb, der hjælper med at måle teamets præstation, identificere flaskehalse og træffe datadrevne beslutninger for at rette op på dem.
-
-## Vandfald
-Al softwareudvikling er forskellig og kræver en passende tilgang, der skal følges baseret på de interne og eksterne faktorer. Nogle situationer, hvor brugen af ​​vandfaldsmodellen er mest hensigtsmæssig, er når:
- * Kravene er meget veldokumenterede, klare og faste.
- * Produktdefinitionen er stabil.
- * Teknologi er forstået og er ikke dynamisk.
- * Der er ingen tvetydige krav.
- * Rigelige ressourcer med nødvendig ekspertise er tilgængelige for at understøtte produktet.
- * Projektet er kort.
-
-Fordelene ved vandfaldsudvikling er, at det giver mulighed for afdelingsfordeling og kontrol. Der kan fastsættes en tidsplan med deadlines for hvert udviklingstrin, og et produkt kan fortsætte gennem udviklingsprocessens modelfaser én efter én.
-
-Udviklingen går fra koncept, over design, implementering, test, installation, fejlfinding og ender ved drift og vedligeholdelse. Hver udviklingsfase forløber i streng rækkefølge.
-
-Ulempen ved vandfaldsudvikling er, at den ikke tillader megen refleksion eller revision. Når først en applikation er i teststadiet, er det meget svært at gå tilbage og ændre noget, der ikke var veldokumenteret eller gennemtænkt i konceptfasen.
