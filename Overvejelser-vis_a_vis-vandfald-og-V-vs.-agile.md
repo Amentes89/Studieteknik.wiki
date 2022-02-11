@@ -1,6 +1,5 @@
 ## Agile
-Agile er en iterativ og trinvis tilgang til projektledelse, der hjælper teams med at holde trit med kravene fra den moderne arbejdsplads. Den består af forskellige metoder, og alle er baseret på begreberne fleksibilitet, gennemsigtighed, kvalitet og løbende forbedringer.
-
+Agile er en iterativ og trinvis tilgang til projektledelse, der hjælper teams med at holde trit med kravene fra den moderne arbejdsplads. Den består af forskellige metoder, og alle er baseret på begreberne fleksibilitet, gennemsigtighed, kvalitet og løbende forbedringer.  
 Fordelene ved Agile gør ledernes arbejde lettere og giver dem mulighed for at have større kontrol over deres projekter. Det, der gør Agile projektledelse helt unik, er det faktum, at den både fokuserer at levere kvalitet og værdi til kunden og at gennemføre projektet inden for de givne projektbegrænsninger.
 
 I Agile projektledelse er test en integreret del af projektudførelsesfasen, hvilket betyder, at den samlede kvalitet af det endelige produkt er større. Kunden forbliver involveret i udviklingsprocessen og kan bede om ændringer afhængigt af markedsrealiteterne. Da Agile er en iterativ proces, bliver selvorganiserende teams ved med at lære og vokse med tiden og fortsætte med at forbedre sig.
