@@ -13,6 +13,34 @@ Udviklingen går fra koncept, over design, implementering, test, installation, f
 
 Ulempen ved vandfaldsudvikling er, at den ikke tillader megen refleksion eller revision. Når først en applikation er i teststadiet, er det meget svært at gå tilbage og ændre noget, der ikke var veldokumenteret eller gennemtænkt i konceptfasen.
 
+## V-modellen
+Ligesom vandfaldsmodellen er den V-formede cyklus en sekventiel vej til udførelse af processer. Hver fase skal afsluttes, før den næste fase begynder. 
+
+Test af produktet planlægges parallelt med en tilsvarende udviklingsfase i V-model.
+
+Før udviklingen startes, oprettes en systemtestplan. Testplanen fokuserer på at opfylde den funktionalitet, der er specificeret i kravindsamlingen.
+
+High-level design (HLD) fasen fokuserer på systemarkitektur og design. Det giver overblik over løsning, platform, system, produkt og service/proces. En integrationstestplan oprettes også i denne fase for at teste stykkerne af softwaresystemernes evne til at arbejde sammen.
+
+Low-level design (LLD) fasen er, hvor de faktiske softwarekomponenter bliver designet. Den definerer den faktiske logik for hver eneste komponent i systemet. Klassediagram med alle metoder og relationer mellem klasser falder ind under LLD. Komponenttests oprettes også i denne fase.
+
+Implementeringsfasen er igen, hvor al kodning finder sted. Når kodningen er færdig, fortsætter eksekveringsstien op på højre side af V'et, hvor de tidligere udviklede testplaner nu tages i brug.
+
+Kodning sker i bunden af ​​V-modellen. Moduldesign konverteres til kode af udviklere. Enhedstest udføres af udviklerne på koden skrevet af dem.
+
+Fordele ved V-modellen:
+ * Enkel og nem at bruge.
+ * Testaktiviteter som planlægning og testdesign sker i god tid før kodning.
+ * Proaktiv defektsporing – det vil sige, at defekter opdages på et tidligt tidspunkt.
+ * Undgår nedadgående strøm af defekterne.
+ * Fungerer godt til små projekter, hvor kravene er lette at forstå.
+
+Ulemper ved V-modellen:
+ * Meget stiv og ufleksibel.
+ * Software udvikles i implementeringsfasen, så der bliver ikke produceret tidlige prototyper af softwaren.
+ * Hvis der sker ændringer midtvejs, skal testdokumenterne og kravdokumenterne opdateres.
+
+
 ## Agile
 Agile er en iterativ og trinvis tilgang til projektledelse, der hjælper teams med at holde trit med kravene fra den moderne arbejdsplads. Den består af forskellige metoder, og alle er baseret på begreberne fleksibilitet, gennemsigtighed, kvalitet og løbende forbedringer.
 
